@@ -1,10 +1,8 @@
 # myskills
 
-我在日常工作中使用的 16 个 Agent Skills：把问题说清楚，把实现做扎实，把结果交付完整。
+日常工作中使用的 16 个 Skills。
 
-这是一份可独立安装、继续修改的个人技能合集。以本机已安装的非系统技能为起点，保留每个技能的脚本、参考资料和资源文件，并处理了迁移后的路径与缺失依赖。不包含 Codex 系统技能或由其他插件管理的技能。
-
-组织方式参考 [Matt Pocock Skills](https://github.com/mattpocock/skills) 和 [pstack](https://github.com/cursor/plugins/tree/main/pstack)。收录并不表示全部原创；来源和许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+参考 [Matt Pocock Skills](https://github.com/mattpocock/skills) 和 [pstack](https://github.com/cursor/plugins/tree/main/pstack)。收录并不表示全部原创；来源和许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 安装
 
@@ -53,7 +51,7 @@ claude --plugin-dir .
 | [grilling](skills/grilling/SKILL.md) | 通过分轮追问澄清计划与决策 | 帮我逐轮检验这个方案，给出建议并等我回答。 |
 | [sharpen](skills/sharpen/SKILL.md) | 深化任务并改写提示词 | 把这个任务描述打磨得更深入、更准确。 |
 | [reframe](skills/reframe/SKILL.md) | 寻找准确的专业概念与问题表述 | 这类系统在工程上叫什么？帮我重新表述。 |
-| [bro](skills/bro/SKILL.md) | 上一条回复太晦涩 | 把刚才那段讲得简单、直接一些。 |
+| [bro](skills/bro/SKILL.md) | 上一条回复看不懂 | 说人话（我是小学生）。 |
 
 ### 从方案推进到可靠实现
 
