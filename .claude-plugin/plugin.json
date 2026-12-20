@@ -1,0 +1,34 @@
+{
+  "name": "myskills",
+  "version": "0.1.0",
+  "description": "Personal agent skills for clear thinking, reliable engineering, reading and creating.",
+  "author": {
+    "name": "myskills contributors"
+  },
+  "keywords": [
+    "skills",
+    "engineering",
+    "productivity",
+    "design",
+    "research"
+  ],
+  "skills": [
+    "./skills/in-your-own-words",
+    "./skills/grilling",
+    "./skills/sharpen",
+    "./skills/reframe",
+    "./skills/bro",
+    "./skills/to-spec",
+    "./skills/to-tickets",
+    "./skills/tdd",
+    "./skills/improve-codebase-architecture",
+    "./skills/create-verification-skill",
+    "./skills/correct",
+    "./skills/no-prose",
+    "./skills/retro",
+    "./skills/handoff",
+    "./skills/literature-deep-reading",
+    "./skills/guizang-ppt-skill",
+    "./skills/ui-ux-pro-max"
+  ]
+}

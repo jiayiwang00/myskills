@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "name": "myskills",
+  "version": "0.1.0",
+  "imported_at": "2026-12-20T20:26:14+08:00",
+  "categories": {
+    "clarity": "先把问题说清楚",
+    "engineering": "从方案推进到可靠实现",
+    "improvement": "让后续工作更顺畅",
+    "creation": "阅读与表达"
+  },
+  "skills": [
+    {
+      "name": "in-your-own-words",
+      "category": "clarity",
+      "summary": "确认对目标和问题的理解",
+      "imported_skill_sha256": "fa8ba74e27d7be371dc270ec78bbf816411477d0dfab185356c861ac8dd413ad",
+      "upstream": "https://github.com/cursor/plugins/blob/main/pstack/skills/in-your-own-words/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "grilling",
+      "category": "clarity",
+      "summary": "分轮追问，检验计划和决策",
+      "imported_skill_sha256": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
+      "upstream": "https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "sharpen",
+      "category": "clarity",
+      "summary": "深化任务并改写提示词",
+      "imported_skill_sha256": "aac4f8e6a1ffd70e3763314db37d3c2eb0cfea08bc63e98907aca6dae0343031",
+      "upstream": "https://github.com/cursor/plugins/blob/main/pstack/skills/sharpen/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "reframe",
+      "category": "clarity",
+      "summary": "用准确概念重新表述问题",
+      "imported_skill_sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+      "upstream": "https://github.com/cursor/plugins/blob/main/pstack/skills/reframe/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "bro",
+      "category": "clarity",
+      "summary": "将上一条回复改成通俗表达",
+      "imported_skill_sha256": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
+      "upstream": "https://github.com/cursor/plugins/blob/main/pstack/skills/bro/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "to-spec",
+      "category": "engineering",
+      "summary": "将已有讨论整理成可实施规格",
+      "imported_skill_sha256": "43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088",
+      "upstream": "https://github.com/mattpocock/skills/blob/main/skills/engineering/to-spec/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "to-tickets",
+      "category": "engineering",
+      "summary": "拆分可验证且带阻塞关系的任务",
+      "imported_skill_sha256": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
+      "upstream": "https://github.com/mattpocock/skills/blob/main/skills/engineering/to-tickets/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "tdd",
+      "category": "engineering",
+      "summary": "围绕公开行为逐步测试与实现",
+      "imported_skill_sha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
+      "upstream": "https://github.com/mattpocock/skills/blob/main/skills/engineering/tdd/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "category": "engineering",
+      "summary": "发现架构改进机会并生成可视化报告",
+      "imported_skill_sha256": "8617e4fe3fcbf5d5bcdd21999165cf72573c25b61e545779c84acdd76c8309f2",
+      "upstream": "https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "create-verification-skill",
+      "category": "engineering",
+      "summary": "为应用建立真实操作验证技能",
+      "imported_skill_sha256": "d353973547bf8ad8977eca645f4cd4feaed0d32f4b43d1448f906b0a76c4d694",
+      "upstream": "https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "correct",
+      "category": "improvement",
+      "summary": "用结构和自动检查消除重复错误",
+      "imported_skill_sha256": "e347045d00c967a0b831ef883cc6ac79d21329aa10b5968637df95de7febf0ba",
+      "upstream": "https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "no-prose",
+      "category": "improvement",
+      "summary": "将可执行的文字规则转化为检查",
+      "imported_skill_sha256": "d595d57cad379a83b8461621a10f997d0adff9469b27ff858157f15b2fb3dc6b",
+      "upstream": "https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "locally-modified"
+    },
+    {
+      "name": "retro",
+      "category": "improvement",
+      "summary": "复盘编程会话并改进工作环境",
+      "imported_skill_sha256": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
+      "upstream": "https://github.com/mattpocock/skills/blob/main/skills/engineering/retro/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "handoff",
+      "category": "improvement",
+      "summary": "将当前会话整理为交接文档",
+      "imported_skill_sha256": "b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05",
+      "upstream": "https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md",
+      "license": "MIT",
+      "source_match_at_import": "identical"
+    },
+    {
+      "name": "literature-deep-reading",
+      "category": "creation",
+      "summary": "分阶段精读学术论文",
+      "imported_skill_sha256": "7b2b1c1b8484a563ddbe613b283c2bfa8bf1ffd4c6c5cf81284f9e1af2b5bb5b",
+      "upstream": null,
+      "license": "UNSPECIFIED",
+      "source_match_at_import": "local-only"
+    },
+    {
+      "name": "guizang-ppt-skill",
+      "category": "creation",
+      "summary": "制作杂志风或瑞士风网页演示",
+      "imported_skill_sha256": "57f046e2c8600bb9d5de9dafc6ff1860d13e28eb0d94c6790c58e8ca8ca5e839",
+      "upstream": "https://github.com/op7418/guizang-ppt-skill",
+      "license": "AGPL-3.0",
+      "source_match_at_import": "local-checkout"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "category": "creation",
+      "summary": "查询设计资料并设计和审查界面",
+      "imported_skill_sha256": "ea087c341bfb5b23195c7302027268ede86da802554c18a5c4896a6017b439f9",
+      "upstream": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT",
+      "source_match_at_import": "not-compared"
+    }
+  ]
+}
