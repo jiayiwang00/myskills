@@ -1,6 +1,6 @@
 # myskills
 
-我在日常工作中使用的 17 个 Agent Skills：把问题说清楚，把实现做扎实，把结果交付完整。
+我在日常工作中使用的 16 个 Agent Skills：把问题说清楚，把实现做扎实，把结果交付完整。
 
 这是一份可独立安装、继续修改的个人技能合集。以本机已安装的非系统技能为起点，保留每个技能的脚本、参考资料和资源文件，并处理了迁移后的路径与缺失依赖。不包含 Codex 系统技能或由其他插件管理的技能。
 
@@ -74,11 +74,10 @@ claude --plugin-dir .
 | [retro](skills/retro/SKILL.md) | 复盘一次编程会话 | 复盘这次工作，提出能改善后续会话的环境改进。 |
 | [handoff](skills/handoff/SKILL.md) | 换会话或交给另一个 Agent | 为下一次继续排障整理交接文档。 |
 
-### 阅读与表达
+### 设计与表达
 
 | 技能 | 什么时候用 | 示例请求 |
 | --- | --- | --- |
-| [literature-deep-reading](skills/literature-deep-reading/SKILL.md) | 分阶段理解学术论文 | 从问题、方法和证据入手，带我精读这篇论文。 |
 | [guizang-ppt-skill](skills/guizang-ppt-skill/SKILL.md) | 制作横向翻页网页 PPT | 把这份内容做成瑞士风的网页演示。 |
 | [ui-ux-pro-max](skills/ui-ux-pro-max/SKILL.md) | 设计、实现或审查界面 | 先确定视觉方向，再检查交互与可访问性。 |
 
@@ -117,13 +116,13 @@ python3 scripts/validate.py
 
 检查覆盖技能名称与描述、技能清单、插件发现路径、Markdown 本地链接、调用策略和导出杂项。GitHub Actions 会运行同一条命令，并实际执行 UI 查询和 PPT 模板检查；这不等同于对每个技能进行完整的行为评估。
 
-本次整理还使用 skills CLI 1.11.0 在临时 Codex 项目中实际安装了全部 17 个技能，确认 159 个技能文件与仓库逐一一致；Claude Code 的插件描述和 marketplace 描述均通过原生校验。临时安装已清理。
+本次整理还使用 skills CLI 1.11.0 在临时 Codex 项目中实际安装了全部 16 个技能，确认 157 个技能文件与仓库逐一一致；Claude Code 的插件描述和 marketplace 描述均通过原生校验。临时安装已清理。
 
 新增技能时放到 `skills/<name>/SKILL.md`，将其加入 `catalog.json`、本 README 和 Claude 插件的技能列表，保留来源与许可证后运行检查。
 
 ```text
 myskills/
-├── skills/                  # 17 个技能及各自的资源
+├── skills/                  # 16 个技能及各自的资源
 ├── catalog.json             # 分类、简介、来源和导入记录
 ├── .cursor-plugin/          # Cursor 插件描述
 ├── .claude-plugin/          # Claude 插件及 marketplace 描述
@@ -134,6 +133,6 @@ myskills/
 
 ## 来源与许可
 
-技能来自个人本地安装快照，包含 pstack、Matt Pocock Skills、Guizang PPT 和 UI/UX Pro Max 的内容。每个已确认上游的技能保留相应许可证；网页 PPT 使用 AGPL-3.0。`literature-deep-reading` 的本地副本未附许可证，本仓库没有替其声明新的许可。
+技能来自个人本地安装快照，包含 pstack、Matt Pocock Skills、Guizang PPT 和 UI/UX Pro Max 的内容。每个已确认上游的技能保留相应许可证；网页 PPT 使用 AGPL-3.0。
 
 本仓库新增的说明、清单和维护脚本采用 MIT；各技能和数据继续适用其原许可证。详情见 [第三方说明](THIRD_PARTY_NOTICES.md)。

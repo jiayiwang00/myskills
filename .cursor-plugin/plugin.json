@@ -1,7 +1,7 @@
 {
   "name": "myskills",
   "version": "0.1.0",
-  "description": "Personal agent skills for clear thinking, reliable engineering, reading and creating.",
+  "description": "Personal agent skills for clear thinking, reliable engineering, design and presentation.",
   "author": {
     "name": "myskills contributors"
   },
@@ -9,8 +9,7 @@
     "skills",
     "engineering",
     "productivity",
-    "design",
-    "research"
+    "design"
   ],
   "displayName": "My Skills",
   "category": "developer-tools",

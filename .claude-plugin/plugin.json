@@ -1,7 +1,7 @@
 {
   "name": "myskills",
   "version": "0.1.0",
-  "description": "Personal agent skills for clear thinking, reliable engineering, reading and creating.",
+  "description": "Personal agent skills for clear thinking, reliable engineering, design and presentation.",
   "author": {
     "name": "myskills contributors"
   },
@@ -9,8 +9,7 @@
     "skills",
     "engineering",
     "productivity",
-    "design",
-    "research"
+    "design"
   ],
   "skills": [
     "./skills/in-your-own-words",
@@ -27,7 +26,6 @@
     "./skills/no-prose",
     "./skills/retro",
     "./skills/handoff",
-    "./skills/literature-deep-reading",
     "./skills/guizang-ppt-skill",
     "./skills/ui-ux-pro-max"
   ]

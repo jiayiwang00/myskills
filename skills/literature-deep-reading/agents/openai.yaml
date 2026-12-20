@@ -1,4 +1,0 @@
-interface:
-  display_name: "文献精读"
-  short_description: "分阶段解析论文核心问题、方法、证据、概念框架与阅读路线"
-  default_prompt: "Use $literature-deep-reading to help me understand a paper step by step."

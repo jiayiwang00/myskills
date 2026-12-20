@@ -1,6 +1,6 @@
 {
   "name": "myskills",
-  "description": "Personal agent skills for clear thinking, reliable engineering, reading and creating.",
+  "description": "Personal agent skills for clear thinking, reliable engineering, design and presentation.",
   "owner": {
     "name": "myskills contributors"
   },
@@ -8,7 +8,7 @@
     {
       "name": "myskills",
       "source": "./",
-      "description": "Personal agent skills for clear thinking, reliable engineering, reading and creating."
+      "description": "Personal agent skills for clear thinking, reliable engineering, design and presentation."
     }
   ]
 }
